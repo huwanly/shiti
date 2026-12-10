@@ -1,12 +1,10 @@
 {
   "packageName": "cn.shiti.study",
-  "versionCode": 25,
-  "versionName": "1.0.24",
-  "downloadUrl": "https://github.com/huwanly/shiti/releases/download/v1.0.24/shiti.apk",
-  "features": [
-    "题目笔记新增画笔，可在题干和参考答案上圈画、撤销并随笔记保存。"
-  ],
+  "versionCode": 26,
+  "versionName": "1.0.25",
+  "downloadUrl": "https://github.com/huwanly/shiti/releases/download/v1.0.25/shiti.apk",
   "fixes": [
-    "更新提示改为通用的 APK 下载安装说明。"
+    "从后台回到拾题时会自动检查更新。",
+    "自动检查遇到网络错误会重试，同一版本在本次打开期间只自动提示一次。"
   ]
 }
