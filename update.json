@@ -1,0 +1,12 @@
+{
+  "packageName": "cn.shiti.study",
+  "versionCode": 24,
+  "versionName": "1.0.23",
+  "downloadUrl": "https://github.com/huwanly/shiti/releases/download/v1.0.23/shiti.apk",
+  "features": [
+    "打开拾题时自动检查 GitHub 上的新版本。"
+  ],
+  "fixes": [
+    "改进带自动编号的 Word 文档的题号识别和答案匹配。"
+  ]
+}
