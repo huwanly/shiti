@@ -1,11 +1,11 @@
 {
   "packageName": "cn.shiti.study",
-  "versionCode": 28,
-  "versionName": "1.0.27",
-  "downloadUrl": "https://github.com/huwanly/shiti/releases/download/v1.0.27/shiti.apk",
-  "mirrorDownloadUrl": "https://ghfast.top/https://github.com/huwanly/shiti/releases/download/v1.0.27/shiti.apk",
+  "versionCode": 30,
+  "versionName": "1.0.29",
+  "downloadUrl": "https://github.com/huwanly/shiti/releases/download/v1.0.29/shiti.apk",
+  "mirrorDownloadUrl": "https://ghfast.top/https://github.com/huwanly/shiti/releases/download/v1.0.29/shiti.apk",
   "features": [
-    "增强本地 PDF 识别。逐页检查提取文本质量，对疑似漏字或乱码页面调用本地 OCR。",
-    "优化题目结构检查，覆盖题号单独换行的情况。"
+    "修复 Word 文档导入时 AI 辅助提取残留的格式标记和转义下划线导致的题干、答案显示异常。",
+    "改进“正确答案”标注与填空题答案的配对，并清理现有题库中的相关格式残留。"
   ]
 }
