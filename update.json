@@ -1,11 +1,11 @@
 {
   "packageName": "cn.shiti.study",
-  "versionCode": 30,
-  "versionName": "1.0.29",
-  "downloadUrl": "https://github.com/huwanly/shiti/releases/download/v1.0.29/shiti.apk",
-  "mirrorDownloadUrl": "https://ghfast.top/https://github.com/huwanly/shiti/releases/download/v1.0.29/shiti.apk",
+  "versionCode": 31,
+  "versionName": "1.0.30",
+  "downloadUrl": "https://github.com/huwanly/shiti/releases/download/v1.0.30/shiti.apk",
+  "mirrorDownloadUrl": "https://ghfast.top/https://github.com/huwanly/shiti/releases/download/v1.0.30/shiti.apk",
   "features": [
-    "修复 Word 文档导入时 AI 辅助提取残留的格式标记和转义下划线导致的题干、答案显示异常。",
-    "改进“正确答案”标注与填空题答案的配对，并清理现有题库中的相关格式残留。"
+    "在「我的题库」点「组合题库」，选择两个或更多题库，保存为自定义题集一起复习，保留原题库和练习记录。",
+    "单个题库和自定义题集都可以生成分享码。接收者在「我的题库」点「粘贴分享码」，核对名称和题量后即可导入。"
   ]
 }
