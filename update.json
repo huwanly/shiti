@@ -1,11 +1,12 @@
 {
   "packageName": "cn.shiti.study",
-  "versionCode": 31,
-  "versionName": "1.0.30",
-  "downloadUrl": "https://github.com/huwanly/shiti/releases/download/v1.0.30/shiti.apk",
-  "mirrorDownloadUrl": "https://ghfast.top/https://github.com/huwanly/shiti/releases/download/v1.0.30/shiti.apk",
+  "versionCode": 32,
+  "versionName": "1.0.31",
+  "downloadUrl": "https://github.com/huwanly/shiti/releases/download/v1.0.31/shiti.apk",
+  "mirrorDownloadUrl": "https://ghfast.top/https://github.com/huwanly/shiti/releases/download/v1.0.31/shiti.apk",
   "features": [
-    "在「我的题库」点「组合题库」，选择两个或更多题库，保存为自定义题集一起复习，保留原题库和练习记录。",
-    "单个题库和自定义题集都可以生成分享码。接收者在「我的题库」点「粘贴分享码」，核对名称和题量后即可导入。"
+    "大题库分享码改用 gzip 压缩和适合复制粘贴的编码，降低长码被剪贴板或聊天软件截断的概率。",
+    "支持导入旧版分享码，并自动忽略分享码中的换行和空白字符。",
+    "大题库使用压缩分享码时会提示接收方升级到拾题 1.0.31 或更新版本。"
   ]
 }
