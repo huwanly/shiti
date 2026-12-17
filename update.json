@@ -1,12 +1,11 @@
 {
   "packageName": "cn.shiti.study",
-  "versionCode": 32,
-  "versionName": "1.0.31",
-  "downloadUrl": "https://github.com/huwanly/shiti/releases/download/v1.0.31/shiti.apk",
-  "mirrorDownloadUrl": "https://ghfast.top/https://github.com/huwanly/shiti/releases/download/v1.0.31/shiti.apk",
+  "versionCode": 34,
+  "versionName": "1.0.33",
+  "downloadUrl": "https://github.com/huwanly/shiti/releases/download/v1.0.33/shiti.apk",
   "features": [
-    "大题库分享码改用 gzip 压缩和适合复制粘贴的编码，降低长码被剪贴板或聊天软件截断的概率。",
-    "支持导入旧版分享码，并自动忽略分享码中的换行和空白字符。",
-    "大题库使用压缩分享码时会提示接收方升级到拾题 1.0.31 或更新版本。"
+    "提升旧版 Word 题库中表格答案、分行答案及异常题号的识别能力。",
+    "修复部分章节答案错配，并减少答案区内容被误识别为题目的情况。",
+    "增加解析回归测试；文档原文缺失的答案仍保留待补，不擅自猜测。"
   ]
 }
