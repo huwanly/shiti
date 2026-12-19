@@ -1,11 +1,11 @@
 {
   "packageName": "cn.shiti.study",
-  "versionCode": 34,
-  "versionName": "1.0.33",
-  "downloadUrl": "https://github.com/huwanly/shiti/releases/download/v1.0.33/shiti.apk",
+  "versionCode": 35,
+  "versionName": "1.0.34",
+  "downloadUrl": "https://github.com/huwanly/shiti/releases/download/v1.0.34/shiti.apk",
   "features": [
-    "提升旧版 Word 题库中表格答案、分行答案及异常题号的识别能力。",
-    "修复部分章节答案错配，并减少答案区内容被误识别为题目的情况。",
-    "增加解析回归测试；文档原文缺失的答案仍保留待补，不擅自猜测。"
+    "修复选项末尾混入答案标注的问题，覆盖已有题库和分享网页导入、导出。",
+    "自动清理同类受污染选项，同时避免误删题干、答案正文和普通冒号内容。",
+    "修复《精神病学习通》题库中 76 个受污染选项。"
   ]
 }
