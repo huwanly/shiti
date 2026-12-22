@@ -1,11 +1,11 @@
 {
   "packageName": "cn.shiti.study",
-  "versionCode": 35,
-  "versionName": "1.0.34",
-  "downloadUrl": "https://github.com/huwanly/shiti/releases/download/v1.0.34/shiti.apk",
+  "versionCode": 36,
+  "versionName": "1.0.35",
+  "downloadUrl": "https://github.com/huwanly/shiti/releases/download/v1.0.35/shiti.apk",
   "features": [
-    "修复选项末尾混入答案标注的问题，覆盖已有题库和分享网页导入、导出。",
-    "自动清理同类受污染选项，同时避免误删题干、答案正文和普通冒号内容。",
-    "修复《精神病学习通》题库中 76 个受污染选项。"
+    "修复同一份 PDF 包含多套习题时，重复出现的单选题标题未能重新切换题型的问题。",
+    "修复跨页或换行的单选题、多选题标题识别，避免后续题目全部被归为多选题。",
+    "修复“A 型慢性胃炎”等题干被误识别为 A 选项导致题目不完整的问题。"
   ]
 }
